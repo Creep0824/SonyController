@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "WebSearch",
+      "Bash(xcodebuild:*)",
+      "Bash(mkdir -p SonyRemote/SonyRemote/App)",
+      "Bash(mkdir -p SonyRemote/SonyRemote/Core/Network)",
+      "Bash(mkdir -p SonyRemote/SonyRemote/Core/DeviceDiscovery)",
+      "Bash(mkdir -p SonyRemote/SonyRemote/Core/Storage)",
+      "Bash(mkdir -p SonyRemote/SonyRemote/Features/RemoteControl)"
+    ]
+  }
+}
